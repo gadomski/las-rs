@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.11.3](https://github.com/gadomski/las-rs/compare/v0.11.2...v0.11.3) - 2026-12-15
+
+### Other
+
+- *(deps)* bump actions/create-github-app-token from 3.3.0 to 3.4.0 ([#163](https://github.com/gadomski/las-rs/pull/163))
+- *(deps)* update laz requirement from 0.13.0 to 0.14.0 ([#162](https://github.com/gadomski/las-rs/pull/162))
+
 ## [0.11.2](https://github.com/gadomski/las-rs/compare/v0.11.1...v0.11.2) - 2026-10-19
 
 ### Fixed
